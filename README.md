@@ -15,16 +15,16 @@ Currently, I am expanding my foundational knowledge into the Game Development sp
 ![Batch](https://img.shields.io/badge/Batch-000000?style=for-the-badge&logo=windows-terminal&logoColor=white)
 
 **Currently Learning:**  
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 **Environments & Tools:**  
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-*(Also utilizing: WSL, GenAI, yt-dlp. Planned: Unreal Engine)*
+*(Also utilizing: WSL, GenAI, yt-dlp.)*
 
 **Focus Areas:**  
 ![Game Development](https://img.shields.io/badge/Game_Developer-101010?style=for-the-badge)
@@ -35,9 +35,8 @@ Currently, I am expanding my foundational knowledge into the Game Development sp
 ---
 
 ### What I Have Worked On
-* Deep-diving into **Unity** to understand how core game development and game loops work.
-* Prepping to learn **C#** and **C++** to build more complex, interactive systems.
-* Refined my custom **Debian/WSL Docker Homelab** (running Jellyfin, the *arr stack, and Tailscale).
+* Prepping to learn **C** and **C++** to build more complex, interactive systems.
+* Refined my custom **Debian/WSL Docker Homelab** (running Jellyfin, the *arr stack, Tailscale and other useful services).
 
 ### Fun Fact / Technical Story
 I once saw a cool local AI project online, but the developer hadn't released the source code. Determined to recreate it myself, I faced a major hardware constraint: I didn't have a dedicated GPU. Instead of giving up, I decided to test the absolute limits of my integrated graphics (iGPU).
