@@ -1,7 +1,7 @@
 # Hi, I'm NotVarad 
 <!---![](https://komarev.com/ghpvc/?username=NotVarad35)--->
 
-**Portfolio:** [varadkendre.vercel.app](https://varadkendre.vercel.app)
+**Portfolio:** [notvarad.vercel.app](https://notvarad.vercel.app)
 
 I am self-taught in hardware and software, driven by a deep curiosity for how complex systems work at their core. I genuinely have fun building custom server environments, automating workflows, and systematically hunting down software bugs. 
 
@@ -48,6 +48,6 @@ I built the project modularly: first a script to capture desktop screenshots, th
 
 **Reach me at:**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-A9B8FF?style=for-the-badge&logoColor=black)](https://varadkendre.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-A9B8FF?style=for-the-badge&logoColor=black)](https://notvarad.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/notvarad/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:3507varad@gmail.com)
